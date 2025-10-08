@@ -1,0 +1,23 @@
+{
+  "name": "aoc_typescript",
+  "version": "1.0.0",
+  "description": "realearning typescript with advent of code",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Carolinewk/aoc_typescript.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Carolinewk/aoc_typescript/issues"
+  },
+  "homepage": "https://github.com/Carolinewk/aoc_typescript#readme",
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
